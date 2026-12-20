@@ -1,0 +1,32 @@
+{
+    "tasks": [
+        "Go to gym",
+        "Learn LLMOPS"
+    ],
+    "reminders": [
+        {
+            "title": "Review the PR",
+            "time": "6 pm"
+        },
+        {
+            "title": "Review the PR",
+            "time": "03:00"
+        },
+        {
+            "title": "Eat dinner",
+            "time": "04:00"
+        },
+        {
+            "title": "Ride cycle",
+            "time": "01:00"
+        },
+        {
+            "title": "Eat",
+            "time": "evening"
+        },
+        {
+            "title": "Submit assessment code",
+            "time": "6:32"
+        }
+    ]
+}
